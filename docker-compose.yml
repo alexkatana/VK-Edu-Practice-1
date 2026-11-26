@@ -1,0 +1,56 @@
+name: vk-p1-q16
+
+services:
+  silo:
+    image: pgsty/silo:RELEASE.2026-11-12T00-00-00Z
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: lakehouse_demo
+      MINIO_ROOT_PASSWORD: lakehouse_demo_local
+    volumes:
+      - object_data:/data
+
+  postgres:
+    image: postgres:17.12-bookworm
+    environment:
+      POSTGRES_DB: iceberg
+      POSTGRES_USER: iceberg
+      POSTGRES_PASSWORD: iceberg_demo
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "iceberg", "-d", "iceberg"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - catalog_data:/var/lib/postgresql/data
+      - ./config/init.sql:/docker-entrypoint-initdb.d/01-iceberg.sql:ro
+
+  trino:
+    image: trinodb/trino:480
+    mem_limit: 4g
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./config/catalog/tpch.properties:/etc/trino/catalog/tpch.properties:ro
+      - ./config/catalog/lake.properties:/etc/trino/catalog/lake.properties:ro
+      - ./config/jvm.config:/etc/trino/jvm.config:ro
+    ports:
+      - "127.0.0.1::8080"
+
+  bench:
+    profiles: ["tool"]
+    build: .
+    environment:
+      TRINO_URL: http://trino:8080
+      MINIO_ENDPOINT: silo:9000
+      MINIO_ACCESS_KEY: lakehouse_demo
+      MINIO_SECRET_KEY: lakehouse_demo_local
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - ./results:/results
+    command: ["python", "run.py", "--scale", "sf1"]
+
+volumes:
+  object_data:
+  catalog_data:

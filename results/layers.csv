@@ -1,0 +1,6 @@
+layer,table,format,codec,rows,files,bytes
+Bronze,part,PARQUET,ZSTD,200000,1,695912
+Bronze,partsupp,PARQUET,ZSTD,800000,1,5758602
+Bronze,supplier,PARQUET,ZSTD,10000,1,186324
+Silver,silver_parts_suppliers,PARQUET,ZSTD,118274,1,1451633
+Gold,gold_q16,PARQUET,ZSTD,18314,1,41071

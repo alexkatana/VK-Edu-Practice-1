@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!requirements.txt
+!run.py
+!sql/
+!sql/**

@@ -1,0 +1,408 @@
+{
+  "scale": "sf1",
+  "namespace": "q16_261126_111336_79543",
+  "trino": "480",
+  "source_counts": {
+    "part": 200000,
+    "partsupp": 800000,
+    "supplier": 10000
+  },
+  "write_trials": {
+    "parquet_zstd": [
+      {
+        "part": {
+          "query_id": "20261126_111343_00006_fgsq7",
+          "wall_ms": 2820.62,
+          "server_ms": 2787,
+          "processed_rows": 200000,
+          "processed_bytes": 9751702
+        },
+        "partsupp": {
+          "query_id": "20261126_111346_00007_fgsq7",
+          "wall_ms": 1252.98,
+          "server_ms": 1222,
+          "processed_rows": 800000,
+          "processed_bytes": 22512387
+        },
+        "supplier": {
+          "query_id": "20261126_111347_00008_fgsq7",
+          "wall_ms": 531.65,
+          "server_ms": 481,
+          "processed_rows": 10000,
+          "processed_bytes": 1051307
+        }
+      },
+      {
+        "part": {
+          "query_id": "20261126_111358_00027_fgsq7",
+          "wall_ms": 365.77,
+          "server_ms": 351,
+          "processed_rows": 200000,
+          "processed_bytes": 9751754
+        },
+        "partsupp": {
+          "query_id": "20261126_111358_00028_fgsq7",
+          "wall_ms": 751.31,
+          "server_ms": 733,
+          "processed_rows": 800000,
+          "processed_bytes": 22512375
+        },
+        "supplier": {
+          "query_id": "20261126_111359_00029_fgsq7",
+          "wall_ms": 279.81,
+          "server_ms": 262,
+          "processed_rows": 10000,
+          "processed_bytes": 1051196
+        }
+      }
+    ],
+    "parquet_gzip": [
+      {
+        "part": {
+          "query_id": "20261126_111348_00009_fgsq7",
+          "wall_ms": 607.67,
+          "server_ms": 582,
+          "processed_rows": 200000,
+          "processed_bytes": 9751628
+        },
+        "partsupp": {
+          "query_id": "20261126_111348_00010_fgsq7",
+          "wall_ms": 1196.46,
+          "server_ms": 1172,
+          "processed_rows": 800000,
+          "processed_bytes": 22512051
+        },
+        "supplier": {
+          "query_id": "20261126_111349_00011_fgsq7",
+          "wall_ms": 359.9,
+          "server_ms": 342,
+          "processed_rows": 10000,
+          "processed_bytes": 1051165
+        }
+      },
+      {
+        "part": {
+          "query_id": "20261126_111353_00018_fgsq7",
+          "wall_ms": 540.07,
+          "server_ms": 525,
+          "processed_rows": 200000,
+          "processed_bytes": 9751662
+        },
+        "partsupp": {
+          "query_id": "20261126_111354_00019_fgsq7",
+          "wall_ms": 1013.23,
+          "server_ms": 993,
+          "processed_rows": 800000,
+          "processed_bytes": 22512484
+        },
+        "supplier": {
+          "query_id": "20261126_111355_00020_fgsq7",
+          "wall_ms": 308.98,
+          "server_ms": 293,
+          "processed_rows": 10000,
+          "processed_bytes": 1051413
+        }
+      }
+    ],
+    "orc_zstd": [
+      {
+        "part": {
+          "query_id": "20261126_111350_00012_fgsq7",
+          "wall_ms": 767.25,
+          "server_ms": 744,
+          "processed_rows": 200000,
+          "processed_bytes": 9751861
+        },
+        "partsupp": {
+          "query_id": "20261126_111351_00013_fgsq7",
+          "wall_ms": 782.2,
+          "server_ms": 741,
+          "processed_rows": 800000,
+          "processed_bytes": 22512144
+        },
+        "supplier": {
+          "query_id": "20261126_111351_00014_fgsq7",
+          "wall_ms": 339.92,
+          "server_ms": 321,
+          "processed_rows": 10000,
+          "processed_bytes": 1051382
+        }
+      },
+      {
+        "part": {
+          "query_id": "20261126_111355_00021_fgsq7",
+          "wall_ms": 418.52,
+          "server_ms": 399,
+          "processed_rows": 200000,
+          "processed_bytes": 9752103
+        },
+        "partsupp": {
+          "query_id": "20261126_111355_00022_fgsq7",
+          "wall_ms": 640.98,
+          "server_ms": 625,
+          "processed_rows": 800000,
+          "processed_bytes": 22512425
+        },
+        "supplier": {
+          "query_id": "20261126_111356_00023_fgsq7",
+          "wall_ms": 274.8,
+          "server_ms": 259,
+          "processed_rows": 10000,
+          "processed_bytes": 1051112
+        }
+      }
+    ],
+    "orc_snappy": [
+      {
+        "part": {
+          "query_id": "20261126_111352_00015_fgsq7",
+          "wall_ms": 485.79,
+          "server_ms": 469,
+          "processed_rows": 200000,
+          "processed_bytes": 9752071
+        },
+        "partsupp": {
+          "query_id": "20261126_111352_00016_fgsq7",
+          "wall_ms": 636.83,
+          "server_ms": 624,
+          "processed_rows": 800000,
+          "processed_bytes": 22512280
+        },
+        "supplier": {
+          "query_id": "20261126_111353_00017_fgsq7",
+          "wall_ms": 301.2,
+          "server_ms": 285,
+          "processed_rows": 10000,
+          "processed_bytes": 1051084
+        }
+      },
+      {
+        "part": {
+          "query_id": "20261126_111356_00024_fgsq7",
+          "wall_ms": 371.5,
+          "server_ms": 358,
+          "processed_rows": 200000,
+          "processed_bytes": 9751897
+        },
+        "partsupp": {
+          "query_id": "20261126_111357_00025_fgsq7",
+          "wall_ms": 670.3,
+          "server_ms": 654,
+          "processed_rows": 800000,
+          "processed_bytes": 22512671
+        },
+        "supplier": {
+          "query_id": "20261126_111357_00026_fgsq7",
+          "wall_ms": 339.72,
+          "server_ms": 317,
+          "processed_rows": 10000,
+          "processed_bytes": 1051713
+        }
+      }
+    ]
+  },
+  "query_trials": {
+    "parquet_zstd": [
+      {
+        "query_id": "20261126_111407_00061_fgsq7",
+        "wall_ms": 491.02,
+        "server_ms": 478,
+        "processed_rows": 1039585,
+        "processed_bytes": 16119339
+      },
+      {
+        "query_id": "20261126_111410_00068_fgsq7",
+        "wall_ms": 425.01,
+        "server_ms": 413,
+        "processed_rows": 1039585,
+        "processed_bytes": 16119339
+      },
+      {
+        "query_id": "20261126_111411_00071_fgsq7",
+        "wall_ms": 401.71,
+        "server_ms": 391,
+        "processed_rows": 1039585,
+        "processed_bytes": 16119339
+      }
+    ],
+    "parquet_gzip": [
+      {
+        "query_id": "20261126_111407_00062_fgsq7",
+        "wall_ms": 657.32,
+        "server_ms": 627,
+        "processed_rows": 1039585,
+        "processed_bytes": 16249255
+      },
+      {
+        "query_id": "20261126_111409_00065_fgsq7",
+        "wall_ms": 456.36,
+        "server_ms": 447,
+        "processed_rows": 1039585,
+        "processed_bytes": 16249255
+      },
+      {
+        "query_id": "20261126_111412_00072_fgsq7",
+        "wall_ms": 499.82,
+        "server_ms": 471,
+        "processed_rows": 1039585,
+        "processed_bytes": 16249255
+      }
+    ],
+    "orc_zstd": [
+      {
+        "query_id": "20261126_111408_00063_fgsq7",
+        "wall_ms": 518.47,
+        "server_ms": 504,
+        "processed_rows": 1039585,
+        "processed_bytes": 19336715
+      },
+      {
+        "query_id": "20261126_111409_00066_fgsq7",
+        "wall_ms": 408.72,
+        "server_ms": 397,
+        "processed_rows": 1039585,
+        "processed_bytes": 19336715
+      },
+      {
+        "query_id": "20261126_111410_00069_fgsq7",
+        "wall_ms": 393.65,
+        "server_ms": 384,
+        "processed_rows": 1039585,
+        "processed_bytes": 19336715
+      }
+    ],
+    "orc_snappy": [
+      {
+        "query_id": "20261126_111408_00064_fgsq7",
+        "wall_ms": 503.27,
+        "server_ms": 493,
+        "processed_rows": 1039585,
+        "processed_bytes": 21682784
+      },
+      {
+        "query_id": "20261126_111410_00067_fgsq7",
+        "wall_ms": 432.28,
+        "server_ms": 423,
+        "processed_rows": 1039585,
+        "processed_bytes": 21682784
+      },
+      {
+        "query_id": "20261126_111411_00070_fgsq7",
+        "wall_ms": 415.28,
+        "server_ms": 406,
+        "processed_rows": 1039585,
+        "processed_bytes": 21682784
+      }
+    ]
+  },
+  "bronze_table_stats": {
+    "parquet_zstd": {
+      "part": {
+        "rows": 200000,
+        "files": 1,
+        "bytes": 695912
+      },
+      "partsupp": {
+        "rows": 800000,
+        "files": 1,
+        "bytes": 5758602
+      },
+      "supplier": {
+        "rows": 10000,
+        "files": 1,
+        "bytes": 186324
+      }
+    },
+    "parquet_gzip": {
+      "part": {
+        "rows": 200000,
+        "files": 1,
+        "bytes": 761224
+      },
+      "partsupp": {
+        "rows": 800000,
+        "files": 1,
+        "bytes": 5797556
+      },
+      "supplier": {
+        "rows": 10000,
+        "files": 1,
+        "bytes": 188864
+      }
+    },
+    "orc_zstd": {
+      "part": {
+        "rows": 200000,
+        "files": 1,
+        "bytes": 470690
+      },
+      "partsupp": {
+        "rows": 800000,
+        "files": 1,
+        "bytes": 5755386
+      },
+      "supplier": {
+        "rows": 10000,
+        "files": 1,
+        "bytes": 166455
+      }
+    },
+    "orc_snappy": {
+      "part": {
+        "rows": 200000,
+        "files": 1,
+        "bytes": 625547
+      },
+      "partsupp": {
+        "rows": 800000,
+        "files": 1,
+        "bytes": 7832880
+      },
+      "supplier": {
+        "rows": 10000,
+        "files": 1,
+        "bytes": 283994
+      }
+    }
+  },
+  "checks": {
+    "schema": {
+      "demo_table": "lake.q16_261126_111336_79543.silver_evolution_demo",
+      "snapshot_id": 6593689809034562691,
+      "null_after_add": 50,
+      "rows_before": 50,
+      "rows_current": 51,
+      "rows_restored": 50,
+      "restored_table": "lake.q16_261126_111336_79543.silver_snapshot_copy"
+    },
+    "duckdb": {
+      "engine": "DuckDB 1.4.3",
+      "table": "lake.q16_261126_111336_79543.parquet_zstd_part",
+      "files": 1,
+      "rows": 200000,
+      "top_brands": [
+        [
+          "Brand#35",
+          8233
+        ],
+        [
+          "Brand#12",
+          8167
+        ],
+        [
+          "Brand#52",
+          8158
+        ],
+        [
+          "Brand#33",
+          8141
+        ],
+        [
+          "Brand#53",
+          8088
+        ]
+      ]
+    }
+  },
+  "q16_matches_source": true
+}

@@ -1,0 +1,5 @@
+layout,format,codec,bytes,files,write_ms,query_ms,q16_rows
+parquet_zstd,PARQUET,ZSTD,6640838,3,3001.07,425.01,18314
+parquet_gzip,PARQUET,GZIP,6747644,3,2013.15,499.82,18314
+orc_zstd,ORC,ZSTD,6392531,3,1611.84,408.72,18314
+orc_snappy,ORC,SNAPPY,8742421,3,1402.67,432.28,18314
